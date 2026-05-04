@@ -1,0 +1,443 @@
+[
+  {
+    "uid": "cred_7a3f2b1c",
+    "type": "leaked_credential",
+    "category": "credential_leak",
+    "severity": "high",
+    "source": {
+      "name": "BreachForums",
+      "type": "dark_web_forum",
+      "url": "http://breachforums[.]is/thread/98234"
+    },
+    "created_at": "2025-04-24T08:14:22Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "email": "m.johnson@meridianfinancial.com",
+      "password_type": "plaintext",
+      "domain": "meridianfinancial.com",
+      "breach_name": "ComboDB Spring 2025",
+      "credential_type": "corporate_email",
+      "record_count": 1
+    }
+  },
+  {
+    "uid": "cred_9d12f5a0",
+    "type": "leaked_credential",
+    "category": "credential_leak",
+    "severity": "critical",
+    "source": {
+      "name": "RaidForums Mirror",
+      "type": "dark_web_forum",
+      "url": "http://raidforums[.]to/thread/55120"
+    },
+    "created_at": "2025-04-24T11:47:03Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "email": "admin@meridianfinancial.com",
+      "password_type": "plaintext",
+      "domain": "meridianfinancial.com",
+      "breach_name": "ComboDB Spring 2025",
+      "credential_type": "admin_account",
+      "record_count": 1,
+      "note": "Account has domain admin privileges"
+    }
+  },
+  {
+    "uid": "dark_mention_3b8c",
+    "type": "dark_web_mention",
+    "category": "brand_mention",
+    "severity": "high",
+    "source": {
+      "name": "XSS.is",
+      "type": "dark_web_forum",
+      "url": "http://xss[.]is/thread/77412"
+    },
+    "created_at": "2025-04-24T15:30:44Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "mention_text": "Selling fresh access to Meridian Financial internal network. RDP available. DM for price.",
+      "domain": "meridianfinancial.com",
+      "actor_alias": "th3_sell3r_99",
+      "threat_type": "initial_access_broker",
+      "price_usd": 3500
+    }
+  },
+  {
+    "uid": "stealer_4f7e2a1",
+    "type": "stealer_log",
+    "category": "infostealer",
+    "severity": "high",
+    "source": {
+      "name": "Telegram — StealerLogsChannel",
+      "type": "telegram_channel",
+      "url": "tg://resolve?domain=stealerlogs_prime"
+    },
+    "created_at": "2025-04-23T09:22:11Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "malware_family": "RedLine Stealer",
+      "affected_credentials": [
+        { "url": "https://office365.com", "email": "p.chen@meridianfinancial.com" },
+        { "url": "https://meridianfinancial.com/vpn", "email": "p.chen@meridianfinancial.com" },
+        { "url": "https://salesforce.com", "email": "p.chen@meridianfinancial.com" }
+      ],
+      "machine_name": "MERIDIAN-LAPTOP-042",
+      "infection_date": "2025-04-21T00:00:00Z",
+      "browser_cookies_stolen": true,
+      "credit_cards_found": 0
+    }
+  },
+  {
+    "uid": "cred_2c9e8d47",
+    "type": "leaked_credential",
+    "category": "credential_leak",
+    "severity": "high",
+    "source": {
+      "name": "Nulled.to",
+      "type": "dark_web_forum",
+      "url": "http://nulled[.]to/thread/43871"
+    },
+    "created_at": "2025-04-23T13:05:38Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "email": "t.okafor@meridianfinancial.com",
+      "password_type": "bcrypt_hash",
+      "domain": "meridianfinancial.com",
+      "breach_name": "LinkedIn 2025 Scrape",
+      "credential_type": "corporate_email",
+      "record_count": 1
+    }
+  },
+  {
+    "uid": "stealer_8b1d3f5",
+    "type": "stealer_log",
+    "category": "infostealer",
+    "severity": "critical",
+    "source": {
+      "name": "Telegram — PrivateLogsVIP",
+      "type": "telegram_channel",
+      "url": "tg://resolve?domain=privatelogs_vip"
+    },
+    "created_at": "2025-04-23T17:41:59Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "malware_family": "Lumma Stealer",
+      "affected_credentials": [
+        { "url": "https://meridianfinancial.com/cfo-portal", "email": "s.reynolds@meridianfinancial.com" },
+        { "url": "https://bloomberg.com", "email": "s.reynolds@meridianfinancial.com" },
+        { "url": "https://meridianfinancial.com/erp", "email": "s.reynolds@meridianfinancial.com" }
+      ],
+      "machine_name": "MERIDIAN-EXEC-007",
+      "infection_date": "2025-04-22T00:00:00Z",
+      "browser_cookies_stolen": true,
+      "credit_cards_found": 2,
+      "note": "Machine belongs to CFO — Sarah Reynolds"
+    }
+  },
+  {
+    "uid": "ransomware_leak_5c2a",
+    "type": "ransomware_mention",
+    "category": "ransomware_leak_site",
+    "severity": "critical",
+    "source": {
+      "name": "LockBit 4.0 Leak Site",
+      "type": "ransomware_leak_site",
+      "url": "http://lockbit4[.]onion/victims/meridian"
+    },
+    "created_at": "2025-04-22T06:18:00Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "group_name": "LockBit 4.0",
+      "status": "countdown_active",
+      "deadline": "2025-05-06T06:00:00Z",
+      "claimed_data_gb": 47.2,
+      "claimed_data_description": "Financial records, client PII, internal contracts, employee HR files",
+      "domain": "meridianfinancial.com",
+      "ransom_demanded_btc": 12.5
+    }
+  },
+  {
+    "uid": "cred_6a4f1b8e",
+    "type": "leaked_credential",
+    "category": "credential_leak",
+    "severity": "high",
+    "source": {
+      "name": "Telegram — CredsMarket",
+      "type": "telegram_channel",
+      "url": "tg://resolve?domain=creds_market_official"
+    },
+    "created_at": "2025-04-22T10:33:27Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "email": "l.martinez@meridianfinancial.com",
+      "password_type": "plaintext",
+      "domain": "meridianfinancial.com",
+      "service": "Microsoft 365",
+      "credential_type": "saas_account",
+      "mfa_enabled": false,
+      "record_count": 1
+    }
+  },
+  {
+    "uid": "api_key_leak_7d9c",
+    "type": "exposed_secret",
+    "category": "api_key_leak",
+    "severity": "high",
+    "source": {
+      "name": "GitHub Public Repository",
+      "type": "code_repository",
+      "url": "https://github[.]com/meridian-dev/internal-tools/commit/a3f9b12"
+    },
+    "created_at": "2025-04-22T14:55:12Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "secret_type": "AWS Access Key",
+      "key_prefix": "AKIA**********EXAMPLE",
+      "repository": "meridian-dev/internal-tools",
+      "committer": "j.park@meridianfinancial.com",
+      "exposed_since": "2025-04-18T00:00:00Z",
+      "services_at_risk": ["S3 Buckets", "EC2 Instances", "RDS Databases"]
+    }
+  },
+  {
+    "uid": "dark_mention_9e4b",
+    "type": "dark_web_mention",
+    "category": "data_for_sale",
+    "severity": "medium",
+    "source": {
+      "name": "Exploit.in",
+      "type": "dark_web_forum",
+      "url": "http://exploit[.]in/thread/88541"
+    },
+    "created_at": "2025-04-21T08:02:45Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "mention_text": "Selling database of 1,200 Meridian Financial employees: names, emails, phone numbers, job titles. Fresh from 2025.",
+      "domain": "meridianfinancial.com",
+      "actor_alias": "data_kingpin",
+      "records_count": 1200,
+      "data_types": ["employee_names", "emails", "phone_numbers", "job_titles"],
+      "price_usd": 800
+    }
+  },
+  {
+    "uid": "phishing_kit_2f7d",
+    "type": "phishing_kit",
+    "category": "phishing",
+    "severity": "medium",
+    "source": {
+      "name": "PhishTank Mirror",
+      "type": "phishing_feed",
+      "url": "https://phishtank[.]org/phish_detail.php?phish_id=8823441"
+    },
+    "created_at": "2025-04-21T11:25:33Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "phishing_domain": "meridian-financial-secure-login[.]com",
+      "target_service": "Microsoft 365 SSO",
+      "impersonating": "meridianfinancial.com",
+      "kit_type": "EvilProxy reverse-proxy",
+      "capable_of_mfa_bypass": true,
+      "hosting_provider": "Bulletproof hosting — RU",
+      "active": true
+    }
+  },
+  {
+    "uid": "cred_3b5e9f2d",
+    "type": "leaked_credential",
+    "category": "credential_leak",
+    "severity": "critical",
+    "source": {
+      "name": "Telegram — VPNCredentials",
+      "type": "telegram_channel",
+      "url": "tg://resolve?domain=vpncreds_leak"
+    },
+    "created_at": "2025-04-21T16:44:00Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "email": "r.whitfield@meridianfinancial.com",
+      "password_type": "plaintext",
+      "domain": "meridianfinancial.com",
+      "service": "Cisco AnyConnect VPN",
+      "credential_type": "vpn_access",
+      "mfa_enabled": false,
+      "note": "Direct network access possible with these credentials"
+    }
+  },
+  {
+    "uid": "stealer_0c6d4a8",
+    "type": "stealer_log",
+    "category": "infostealer",
+    "severity": "high",
+    "source": {
+      "name": "Telegram — RedLineBot",
+      "type": "telegram_channel",
+      "url": "tg://resolve?domain=redline_autoshop"
+    },
+    "created_at": "2025-04-20T07:30:19Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "malware_family": "RedLine Stealer",
+      "affected_credentials": [
+        { "url": "https://meridianfinancial.com/finance-portal", "email": "b.kim@meridianfinancial.com" },
+        { "url": "https://quickbooks.intuit.com", "email": "b.kim@meridianfinancial.com" }
+      ],
+      "machine_name": "MERIDIAN-FIN-018",
+      "infection_date": "2025-04-19T00:00:00Z",
+      "browser_cookies_stolen": true,
+      "department": "Finance"
+    }
+  },
+  {
+    "uid": "breach_vendor_1d3f",
+    "type": "third_party_breach",
+    "category": "supply_chain",
+    "severity": "high",
+    "source": {
+      "name": "HaveIBeenPwned Feed",
+      "type": "breach_notification",
+      "url": "https://haveibeenpwned[.]com/PwnedWebsites#DocuSign2025"
+    },
+    "created_at": "2025-04-20T12:15:04Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "vendor_name": "DocuSign",
+      "breach_date": "2025-03-15T00:00:00Z",
+      "affected_meridian_accounts": 34,
+      "exposed_data": ["email_addresses", "names", "company_name", "last_login"],
+      "breach_size_total": 2400000,
+      "vendor_statement": "Unauthorized access to customer database through compromised support portal"
+    }
+  },
+  {
+    "uid": "dark_mention_6h2k",
+    "type": "dark_web_mention",
+    "category": "threat_actor_discussion",
+    "severity": "high",
+    "source": {
+      "name": "XSS.is",
+      "type": "dark_web_forum",
+      "url": "http://xss[.]is/thread/81033"
+    },
+    "created_at": "2025-04-20T18:52:37Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "mention_text": "Anyone have fresh creds for Meridian Financial? Looking to buy. Have BTC ready.",
+      "domain": "meridianfinancial.com",
+      "actor_alias": "buyer_x0x",
+      "thread_replies": 7,
+      "threat_level": "active_demand"
+    }
+  },
+  {
+    "uid": "cred_5e8b1c4f",
+    "type": "leaked_credential",
+    "category": "credential_leak",
+    "severity": "medium",
+    "source": {
+      "name": "Pastebin Clone",
+      "type": "paste_site",
+      "url": "http://ghostbin[.]com/paste/m8k3a"
+    },
+    "created_at": "2025-04-19T09:41:22Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "email": "hr.admin@meridianfinancial.com",
+      "password_type": "md5_hash",
+      "domain": "meridianfinancial.com",
+      "credential_type": "hr_system",
+      "service": "Workday HRIS",
+      "record_count": 1
+    }
+  },
+  {
+    "uid": "paste_employee_data_7a",
+    "type": "data_paste",
+    "category": "data_exposure",
+    "severity": "medium",
+    "source": {
+      "name": "Pastebin",
+      "type": "paste_site",
+      "url": "https://pastebin[.]com/raw/xK9mB3qZ"
+    },
+    "created_at": "2025-04-19T14:28:11Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "content_summary": "List of 89 Meridian Financial employees with emails and personal phone numbers",
+      "domain": "meridianfinancial.com",
+      "record_count": 89,
+      "data_types": ["email", "personal_phone", "full_name"],
+      "source_suspected": "LinkedIn scrape or insider"
+    }
+  },
+  {
+    "uid": "exposed_git_cred_4c",
+    "type": "exposed_secret",
+    "category": "exposed_credential",
+    "severity": "high",
+    "source": {
+      "name": "GitHub Public Commit",
+      "type": "code_repository",
+      "url": "https://github[.]com/meridian-dev/api-gateway/commit/ff02c45"
+    },
+    "created_at": "2025-04-19T17:03:55Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "secret_type": "Database Connection String",
+      "database": "PostgreSQL — Production",
+      "exposed_by": "dev-contractor@external.com",
+      "repository": "meridian-dev/api-gateway",
+      "exposed_since": "2025-04-17T00:00:00Z",
+      "connection_includes": ["host", "port", "username", "password", "database_name"]
+    }
+  },
+  {
+    "uid": "stealer_7f3c9e1",
+    "type": "stealer_log",
+    "category": "infostealer",
+    "severity": "critical",
+    "source": {
+      "name": "Telegram — LummaC2Shop",
+      "type": "telegram_channel",
+      "url": "tg://resolve?domain=lumma_shop_official"
+    },
+    "created_at": "2025-04-18T10:12:44Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "malware_family": "LummaC2",
+      "affected_credentials": [
+        { "url": "https://meridianfinancial.com/exec-dashboard", "email": "ceo@meridianfinancial.com" },
+        { "url": "https://meridianfinancial.com/board-portal", "email": "ceo@meridianfinancial.com" },
+        { "url": "https://chase.com/business", "email": "ceo@meridianfinancial.com" }
+      ],
+      "machine_name": "MERIDIAN-CEO-001",
+      "infection_date": "2025-04-17T00:00:00Z",
+      "browser_cookies_stolen": true,
+      "session_cookies_active": true,
+      "note": "CRITICAL — active session cookies for CEO may allow authentication bypass without password"
+    }
+  },
+  {
+    "uid": "cred_1a2b3c4d",
+    "type": "leaked_credential",
+    "category": "credential_leak",
+    "severity": "high",
+    "source": {
+      "name": "Dehashed Database",
+      "type": "breach_aggregator",
+      "url": "https://dehashed[.]com/search?query=meridianfinancial.com"
+    },
+    "created_at": "2025-04-18T15:37:09Z",
+    "tenant_id": "tenant_meridian",
+    "data": {
+      "email": "d.nakamura@meridianfinancial.com",
+      "password_type": "plaintext",
+      "domain": "meridianfinancial.com",
+      "service": "Salesforce CRM",
+      "credential_type": "crm_access",
+      "breach_name": "Salesforce Partner Portal Breach 2024",
+      "record_count": 1,
+      "client_data_accessible": true
+    }
+  }
+]
